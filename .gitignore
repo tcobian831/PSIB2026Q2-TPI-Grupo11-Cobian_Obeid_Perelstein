@@ -222,10 +222,6 @@ __marimo__/
 data/raw/
 data/processed/
 
-# Salidas generadas
-outputs/figures/
-outputs/tables/
-
 # Python
 __pycache__/
 *.pyc

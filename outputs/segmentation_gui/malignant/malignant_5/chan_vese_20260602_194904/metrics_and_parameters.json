@@ -1,0 +1,44 @@
+{
+    "image_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\images\\malignant_5.png",
+    "manual_mask_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\masks\\malignant_5_mask.png",
+    "roi_rect": [
+        53,
+        156,
+        203,
+        284
+    ],
+    "seed_xy": [
+        119,
+        180
+    ],
+    "method_parameters": {
+        "method": "chan_vese",
+        "iterations": 300,
+        "mu": 0.03,
+        "lambda1": 1.0,
+        "lambda2": 1.0,
+        "lesion_polarity": "hypoechoic",
+        "segmentation_image": "clahe_fuerte",
+        "initialization": "internal ellipse inside ROI",
+        "opening_kernel_size": 25,
+        "closing_kernel_size": 25,
+        "morphology_order": "open_close",
+        "postprocessing": "ROI + morphology order configurable + largest component + fill holes"
+    },
+    "metrics": {
+        "TP": 9975,
+        "FP": 633,
+        "FN": 1850,
+        "TN": 192698,
+        "Dice": 0.8893148486604556,
+        "Jaccard": 0.8006903194734307,
+        "Sensibilidad": 0.8435517970401691,
+        "Precision": 0.9403280542986425
+    },
+    "outputs": {
+        "image_preprocessed": "outputs\\segmentation_gui\\malignant\\malignant_5\\chan_vese_20260602_194904\\image_preprocessed.png",
+        "manual_mask": "outputs\\segmentation_gui\\malignant\\malignant_5\\chan_vese_20260602_194904\\manual_mask.png",
+        "predicted_mask": "outputs\\segmentation_gui\\malignant\\malignant_5\\chan_vese_20260602_194904\\predicted_mask.png",
+        "comparison_overlay": "outputs\\segmentation_gui\\malignant\\malignant_5\\chan_vese_20260602_194904\\comparison_overlay.png"
+    }
+}

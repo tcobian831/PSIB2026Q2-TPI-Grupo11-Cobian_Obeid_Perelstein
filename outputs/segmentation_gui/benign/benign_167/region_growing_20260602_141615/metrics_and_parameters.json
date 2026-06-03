@@ -1,0 +1,39 @@
+{
+    "image_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\benign\\images\\benign_167.png",
+    "manual_mask_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\benign\\masks\\benign_167_mask.png",
+    "roi_rect": [
+        247,
+        121,
+        328,
+        190
+    ],
+    "seed_xy": [
+        294,
+        166
+    ],
+    "method_parameters": {
+        "method": "region_growing",
+        "tolerance": 75,
+        "lesion_polarity": "symmetric",
+        "segmentation_image": "clahe_moderado",
+        "opening_kernel_size": 17,
+        "closing_kernel_size": 17,
+        "postprocessing": "ROI + opening configurable + largest component + closing configurable + fill holes"
+    },
+    "metrics": {
+        "TP": 2264,
+        "FP": 194,
+        "FN": 300,
+        "TN": 259300,
+        "Dice": 0.9016328156113103,
+        "Jaccard": 0.8208846990572879,
+        "Sensibilidad": 0.8829953198127926,
+        "Precision": 0.9210740439381611
+    },
+    "outputs": {
+        "image_preprocessed": "outputs\\segmentation_gui\\benign\\benign_167\\region_growing_20260602_141615\\image_preprocessed.png",
+        "manual_mask": "outputs\\segmentation_gui\\benign\\benign_167\\region_growing_20260602_141615\\manual_mask.png",
+        "predicted_mask": "outputs\\segmentation_gui\\benign\\benign_167\\region_growing_20260602_141615\\predicted_mask.png",
+        "comparison_overlay": "outputs\\segmentation_gui\\benign\\benign_167\\region_growing_20260602_141615\\comparison_overlay.png"
+    }
+}

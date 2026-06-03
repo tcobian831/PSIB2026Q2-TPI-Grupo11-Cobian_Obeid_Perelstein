@@ -1,0 +1,43 @@
+{
+    "image_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\benign\\images\\benign_401.png",
+    "manual_mask_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\benign\\masks\\benign_401_mask.png",
+    "roi_rect": [
+        150,
+        22,
+        386,
+        202
+    ],
+    "seed_xy": [
+        285,
+        83
+    ],
+    "method_parameters": {
+        "method": "chan_vese",
+        "iterations": 300,
+        "mu": 0.03,
+        "lambda1": 1.0,
+        "lambda2": 1.0,
+        "lesion_polarity": "hypoechoic",
+        "segmentation_image": "clahe_fuerte",
+        "initialization": "internal ellipse inside ROI",
+        "opening_kernel_size": 25,
+        "closing_kernel_size": 25,
+        "postprocessing": "ROI + opening configurable + largest component + closing configurable + fill holes"
+    },
+    "metrics": {
+        "TP": 16645,
+        "FP": 383,
+        "FN": 11923,
+        "TN": 232282,
+        "Dice": 0.730107904202123,
+        "Jaccard": 0.5749369624538012,
+        "Sensibilidad": 0.5826449173900868,
+        "Precision": 0.9775076344843787
+    },
+    "outputs": {
+        "image_preprocessed": "outputs\\segmentation_gui\\benign\\benign_401\\chan_vese_20260602_184953\\image_preprocessed.png",
+        "manual_mask": "outputs\\segmentation_gui\\benign\\benign_401\\chan_vese_20260602_184953\\manual_mask.png",
+        "predicted_mask": "outputs\\segmentation_gui\\benign\\benign_401\\chan_vese_20260602_184953\\predicted_mask.png",
+        "comparison_overlay": "outputs\\segmentation_gui\\benign\\benign_401\\chan_vese_20260602_184953\\comparison_overlay.png"
+    }
+}

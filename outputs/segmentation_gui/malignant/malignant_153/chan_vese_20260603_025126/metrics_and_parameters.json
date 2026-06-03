@@ -1,0 +1,45 @@
+{
+    "image_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\images\\malignant_153.png",
+    "manual_mask_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\masks\\malignant_153_mask.png",
+    "roi_rect": [
+        139,
+        20,
+        542,
+        239
+    ],
+    "seed_xy": [
+        271,
+        155
+    ],
+    "method_parameters": {
+        "method": "chan_vese",
+        "iterations": 300,
+        "mu": 0.03,
+        "lambda1": 1.0,
+        "lambda2": 1.0,
+        "lesion_polarity": "hypoechoic",
+        "segmentation_image": "clahe_fuerte",
+        "initialization": "internal ellipse inside ROI",
+        "opening_kernel_size": 1,
+        "closing_kernel_size": 25,
+        "morphology_order": "open_close",
+        "postprocessing": "ROI + morphology order configurable + largest component + fill holes"
+    },
+    "saved_mask_type": "visible_union",
+    "metrics": {
+        "TP": 123826,
+        "FP": 6657,
+        "FN": 14531,
+        "TN": 246936,
+        "Dice": 0.9211873233149829,
+        "Jaccard": 0.8538899692443488,
+        "Sensibilidad": 0.8949745947078933,
+        "Precision": 0.948981859705862
+    },
+    "outputs": {
+        "image_preprocessed": "outputs\\segmentation_gui\\malignant\\malignant_153\\chan_vese_20260603_025126\\image_preprocessed.png",
+        "manual_mask": "outputs\\segmentation_gui\\malignant\\malignant_153\\chan_vese_20260603_025126\\manual_mask.png",
+        "predicted_mask": "outputs\\segmentation_gui\\malignant\\malignant_153\\chan_vese_20260603_025126\\predicted_mask.png",
+        "comparison_overlay": "outputs\\segmentation_gui\\malignant\\malignant_153\\chan_vese_20260603_025126\\comparison_overlay.png"
+    }
+}

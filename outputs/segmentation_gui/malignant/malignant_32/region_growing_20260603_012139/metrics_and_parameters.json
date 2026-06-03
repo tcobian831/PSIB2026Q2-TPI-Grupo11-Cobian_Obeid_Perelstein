@@ -1,0 +1,41 @@
+{
+    "image_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\images\\malignant_32.png",
+    "manual_mask_path": "C:\\Users\\tomas\\OneDrive\\Documentos\\MATERIAS ITBA\\CUATRIMESTRE VII\\PROCESAMIENTO DE SEÑALES E IMÁGENES BIOMÉDICAS\\PSIB2026Q1-TPI-Grupo11-Cobian_Obeid_Perelstein\\data\\processed\\preprocessed\\robust_bilateral\\malignant\\masks\\malignant_32_mask.png",
+    "roi_rect": [
+        151,
+        220,
+        386,
+        425
+    ],
+    "seed_xy": [
+        263,
+        226
+    ],
+    "method_parameters": {
+        "method": "region_growing",
+        "tolerance": 15,
+        "lesion_polarity": "hypoechoic",
+        "segmentation_image": "clahe_fuerte",
+        "opening_kernel_size": 25,
+        "closing_kernel_size": 25,
+        "morphology_order": "open_close",
+        "postprocessing": "ROI + morphology order configurable + largest component + fill holes"
+    },
+    "saved_mask_type": "visible_union",
+    "metrics": {
+        "TP": 37440,
+        "FP": 1316,
+        "FN": 5701,
+        "TN": 229587,
+        "Dice": 0.9143192058317154,
+        "Jaccard": 0.8421620892097982,
+        "Sensibilidad": 0.8678519274008484,
+        "Precision": 0.9660439673856951
+    },
+    "outputs": {
+        "image_preprocessed": "outputs\\segmentation_gui\\malignant\\malignant_32\\region_growing_20260603_012139\\image_preprocessed.png",
+        "manual_mask": "outputs\\segmentation_gui\\malignant\\malignant_32\\region_growing_20260603_012139\\manual_mask.png",
+        "predicted_mask": "outputs\\segmentation_gui\\malignant\\malignant_32\\region_growing_20260603_012139\\predicted_mask.png",
+        "comparison_overlay": "outputs\\segmentation_gui\\malignant\\malignant_32\\region_growing_20260603_012139\\comparison_overlay.png"
+    }
+}
